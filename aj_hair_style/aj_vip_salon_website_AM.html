@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="am">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>AJ VIP Men's Salon | በቦሌ, አዲስ አበባ ውስጥ ቀዳሚ የፀጉር ሳሎን</title>
+    <meta name="description" content="በቦሌ, አዲስ አበባ የሚገኘውን AJ VIP Men's Salon ይጎብኙ። ባለሙያ ፀጉር አስተካካዮቻችን የፀጉር መቆረጥ፣ መላጨት እና ስታይሊንግን ጨምሮ የቅንጦት አገልግሎቶችን ይሰጣሉ። በአቅራቢያዎ ካሉ ምርጥ የፀጉር ሳሎኖች በአንዱ ቀጠሮ ይያዙ።">
+    <meta name="keywords" content="የወንዶች ፀጉር ቤት አዲስ አበባ, የወንዶች ሳሎን ቦሌ, በአቅራቢያዬ ያለ ፀጉር ቤት, AJ VIP, የወንዶች የውበት ሳሎን ኢትዮጵያ, ምርጥ ፀጉር አስተካካይ ቦሌ, በአቅራቢያዬ ያለ የወንዶች ፀጉር ቤት, አዲስ አበባ ፀጉር ቤት">
+    <link rel="canonical" href="https://www.ajvipsalon.com/am.html"> <!-- Replace with your actual domain -->
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/ico" href="images/aj_logo_draft.ico">
+
+    <!-- Tailwind CSS for utility classes -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts for custom typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #111827;
+            color: #F3F4F6;
+        }
+        h1, h2, h3, h4, .font-display {
+            font-family: 'Playfair Display', serif;
+        }
+        .nav-link {
+            transition: all 0.3s ease;
+            cursor: pointer;
+            padding-bottom: 4px;
+        }
+        .nav-link:hover, .nav-link.active {
+            color: #FBBF24;
+            border-bottom: 2px solid #FBBF24;
+        }
+        .cta-button {
+            transition: all 0.3s ease;
+        }
+        .cta-button:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 25px rgba(251, 191, 36, 0.3);
+        }
+        .page {
+            display: none;
+        }
+        .page.active {
+            display: block;
+        }
+        .service-tab {
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        .service-tab.active {
+            background-color: #FBBF24;
+            color: #111827;
+        }
+        .service-card-container {
+            display: none;
+        }
+        .service-card-container.active {
+            display: grid;
+        }
+        .social-icon {
+            transition: all 0.3s ease;
+        }
+        .social-icon:hover {
+            transform: translateY(-5px) scale(1.1);
+            color: #ffffff;
+        }
+         .social-icon svg {
+             filter: drop-shadow(0 0 5px rgba(0,0,0,0.5));
+             transition: all 0.3s ease;
+        }
+        .social-icon:hover svg {
+            filter: drop-shadow(0 2px 10px rgba(251, 191, 36, 0.7));
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-gray-100">
+
+    <!-- Header & Navigation -->
+    <header class="bg-gray-900/80 backdrop-blur-sm sticky top-0 z-50 shadow-lg shadow-black/30">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="flex items-center space-x-2" onclick="showPage('home'); return false;">
+                <img src="images/aj_logo_draft.jpg" alt="AJ VIP Logo" class="w-10 h-10 rounded-full">
+                <h1 class="text-3xl font-bold tracking-wider text-white font-display">AJ <span class="text-amber-400">VIP</span></h1>
+            </a>
+            <nav class="hidden md:flex items-center space-x-8">
+                <a class="nav-link active text-lg" data-page="home">መነሻ</a>
+                <a class="nav-link text-lg" data-page="services">አገልግሎቶች</a>
+                <a class="nav-link text-lg" data-page="appointment">ቀጠሮ</a>
+                <a class="nav-link text-lg" data-page="gallery-page">ማዕከለ-ስዕላት</a>
+                <a class="nav-link text-lg" data-page="shopping">ሱቅ</a>
+                <a href="aj_vip_salon_website_EN.html" class="text-gray-300 hover:text-amber-400 transition-colors duration-300">English</a>
+                   <a href="aj_vip_salon_website_SW.html" class="text-gray-300 hover:text-amber-400 transition-colors duration-300">Swahili</a>
+                    <a href="aj_vip_salon_website_AR.html" class="text-gray-300 hover:text-amber-400 transition-colors duration-300">Arabic</a>
+
+            </nav>
+            <button id="mobile-menu-button" class="md:hidden text-white focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4">
+            <a class="block py-2 nav-link active" data-page="home">መነሻ</a>
+            <a class="block py-2 nav-link" data-page="services">አገልግሎቶች</a>
+            <a class="block py-2 nav-link" data-page="appointment">ቀጠሮ</a>
+            <a class="block py-2 nav-link" data-page="gallery-page">ማዕከለ-ስዕላት</a>
+            <a class="block py-2 nav-link" data-page="shopping">ሱቅ</a>
+            <a href="aj_vip_salon_website_EN.html" class="block py-2 text-gray-300 hover:text-amber-400 transition-colors duration-300">English</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Home Page -->
+        <section id="home" class="page active">
+            <!-- Hero Section -->
+            <div class="relative min-h-[700px] bg-cover bg-center flex items-center justify-center text-center" style="background-image: url('images/Main_view2.webp');">
+                <div class="absolute inset-0 bg-black/60"></div>
+                <div class="relative z-10 container mx-auto px-6 text-center">
+                    <div class="max-w-2xl mx-auto">
+                        <h2 class="text-5xl md:text-6xl font-bold leading-tight tracking-tight text-white font-display">
+                            AJ <span class="text-amber-400">VIP</span> MEN'S SALON
+                        </h2>
+                        <p class="mt-4 text-xl text-gray-200">
+                           በቦሌ፣ አዲስ አበባ እምብርት ላይ የሚገኝ ቀዳሚ የወንዶች ሳሎን። ፍጹም ገጽታዎን ለመጠበቅ የተነደፈ የባለሙያ እንክብካቤን ይለማመዱ።
+                        </p>
+                        <div class="mt-8 flex flex-wrap gap-4 justify-center">
+                            <button class="cta-button bg-amber-400 text-gray-900 font-bold py-3 px-8 rounded-full text-lg shadow-lg" data-page-target="appointment">ቀጠሮ ይያዙ</button>
+                            <button class="cta-button bg-transparent border-2 border-amber-400 text-white font-bold py-3 px-8 rounded-full text-lg" data-page-target="services">አገልግሎቶችን ይመልከቱ</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tour Our Salon Section -->
+            <div class="container mx-auto px-6 py-16 md:py-24">
+                <h2 class="text-4xl font-bold text-center mb-12 font-display">ሳሎናችንን ይጎብኙ</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <img src="images/Reception.webp" alt="የመቀበያ ቦታ በቦሌ, አዲስ አበባ" class="w-full h-48 object-cover rounded-lg shadow-lg">
+                    <img src="images/indoor_veiw.webp" alt="ምቹ የመጠበቂያ ቦታ" class="w-full h-48 object-cover rounded-lg shadow-lg">
+                    <img src="images/Main_view2.webp" alt="ዋናው የሳሎን ወለል" class="w-full h-48 object-cover rounded-lg shadow-lg">
+                    <img src="images/Outdoor_veiw.webp" alt="የሳሎኑ ውጫዊ እይታ" class="w-full h-48 object-cover rounded-lg shadow-lg">
+                </div>
+            </div>
+            
+            <!-- Find Us Section -->
+            <section id="location" class="bg-gray-800 py-16 md:py-24">
+                <div class="container mx-auto px-6">
+                    <div class="text-center mb-12">
+                         <h2 class="text-4xl font-bold text-white font-display">እኛን ያግኙን</h2>
+                         <p class="mt-4 text-lg text-gray-300">ቦሌ ሪያሊቲ ፕላዛ፣ 3ኛ ፎቅ፣ አዲስ አበባ፣ ኢትዮጵያ</p>
+                    </div>
+                    <div class="aspect-w-16 aspect-h-9 rounded-lg overflow-hidden shadow-2xl">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3940.672877560714!2d38.788574!3d8.999961!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x164b85f3b25a3889%3A0x6291a13b6370423a!2sBole%20Reality%20Plaza!5e0!3m2!1sen!2sus!4v1721896783123!5m2!1sen!2sus" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                     <div class="mt-8 text-center">
+                        <a href="https://share.google/yCspnYQM1VdPXvxk6" target="_blank" rel="noopener noreferrer" class="cta-button bg-amber-400 text-gray-900 font-bold py-3 px-8 rounded-full text-lg shadow-lg inline-block">
+                            አቅጣጫዎችን ያግኙ
+                        </a>
+                    </div>
+                </div>
+            </section>
+        </section>
+
+        <!-- Services Page -->
+        <section id="services" class="page">
+            <div class="container mx-auto px-6 py-16 md:py-24">
+                <div class="text-center mb-12">
+                    <h2 class="text-2xl font-bold text-amber-400 font-display">አገልግሎቶች</h2>
+                    <h3 class="text-4xl font-bold text-white mt-2">ለዘመናዊው ሰው የሚገባ የቅንጦት እንክብካቤ</h3>
+                    <p class="max-w-2xl mx-auto mt-4 text-gray-400">ምርጥ ሆነው እንዲታዩ እና እንዲሰማዎት ለማድረግ ምርጥ ምርቶችን ብቻ በመጠቀም የተመረጡ አገልግሎቶችን እናቀርባለን።</p>
+                </div>
+
+                <!-- Tab Buttons -->
+                <div class="flex flex-wrap justify-center gap-4 mb-10">
+                    <button class="service-tab active font-semibold text-sm py-2 px-6 rounded-full bg-gray-700" data-tab="1">የፀጉር አቆራረጥ</button>
+                    <button class="service-tab font-semibold text-sm py-2 px-6 rounded-full bg-gray-700" data-tab="2">መላጨት</button>
+                    <button class="service-tab font-semibold text-sm py-2 px-6 rounded-full bg-gray-700" data-tab="3">ማስተካከል</button>
+                    <button class="service-tab font-semibold text-sm py-2 px-6 rounded-full bg-gray-700" data-tab="4">ስታይሊንግ</button>
+                    <button class="service-tab font-semibold text-sm py-2 px-6 rounded-full bg-gray-700" data-tab="5">ህክምና እና ማሳጅ</button>
+                </div>
+
+                <!-- Tab Content -->
+                <div>
+                    <!-- Haircut Services -->
+                    <div id="tab-content-1" class="service-card-container active grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                        <div class="bg-gray-800 rounded-lg shadow-lg overflow-hidden text-center p-6">
+                            <img src="images/Hair_cutting.webp" alt="ፀጉር መቁረጥ" class="w-full h-48 object-cover rounded-md mb-4">
+                            <h4 class="text-xl font-bold">ፀጉር መቁረጥ</h4>
+                        </div>
+                        <div class="bg-gray-800 rounded-lg shadow-lg overflow-hidden text-center p-6">
+                            <img src="images/Kid.webp" alt="የልጆች የፀጉር አቆራረጥ" class="w-full h-48 object-cover rounded-md mb-4">
+                            <h4 class="text-xl font-bold">የልጆች የፀጉር አቆራረጥ</h4>
+                        </div>
+                        <div class="bg-gray-800 rounded-lg shadow-lg overflow-hidden text-center p-6">
+                            <img src="images/Stylish_boy.webp" alt="የፀጉር አቆራረጥ እና ሻምፑ" class="w-full h-48 object-cover rounded-md mb-4">
+                            <h4 class="text-xl font-bold">የፀጉር ማስተካከል እና  ሻምፖ</h4>
+                        </div>
+                        <div class="bg-gray-800 rounded-lg shadow-lg overflow-hidden text-center p-6">
+                            <img src="images/shave.webp" alt="ቪአይፒ አቆራረጥ እና ስታይል" class="w-full h-48 object-cover rounded-md mb-4">
+                            <h4 class="text-xl font-bold">ልዩ የ ቪ አይ ፒ  አገልግሎት</h4>
+                        </div>
+                    </div>
+                    <!-- Shaving Services -->
+                    <div id="tab-content-2" class="service-card-container grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                        <div class="bg-gray-800 rounded-lg shadow-lg overflow-hidden text-center p-6">
+                            <img src="images/hot_towl_shave.webp" alt="የፎጣ እጥበት" class="w-full h-48 object-cover rounded-md mb-4">
+                            <h4 class="text-xl font-bold">የፎጣ እጥበት</h4>
+                        </div>
+                        <div class="bg-gray-800 rounded-lg shadow-lg overflow-hidden text-center p-6">
+                            <img src="images/head_shave.webp" alt="ራስ ማስተካከል" class="w-full h-48 object-cover rounded-md mb-4">
+                            <h4 class="text-xl font-bold">የራስ ፀጉር መከርከም</h4>
+                        </div>
+                    </div>
+                    <!-- Trimming Services -->
+                    <div id="tab-content-3" class="service-card-container grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                        <div class="bg-gray-800 rounded-lg shadow-lg overflow-hidden text-center p-6">
+                            <img src="images/Modern_Noramal.webp" alt="የፂም ማስተካከያ" class="w-full h-48 object-cover rounded-md mb-4">
+                            <h4 class="text-xl font-bold">የፂም ማስተካከያ</h4>
+                        </div>
+                        <div class="bg-gray-800 rounded-lg shadow-lg overflow-hidden text-center p-6">
+                            <img src="images/Modern_fade.webp" alt="ላይን አፕ / ቅርፅ ማስተካከል" class="w-full h-48 object-cover rounded-md mb-4">
+                            <h4 class="text-xl font-bold">ላይን አፕ / ቅርፅ ማስተካከል</h4>
+                        </div>
+                    </div>
+                    <!-- Hairstyling Services -->
+                    <div id="tab-content-4" class="service-card-container grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                        <div class="bg-gray-800 rounded-lg shadow-lg overflow-hidden text-center p-6">
+                            <img src="images/Styling_image.webp" alt="ፕሮፌሽናል ስታይሊንግ" class="w-full h-48 object-cover rounded-md mb-4">
+                            <h4 class="text-xl font-bold">ፕሮፌሽናል ስታይሊንግ</h4>
+                        </div>
+                        <div class="bg-gray-800 rounded-lg shadow-lg overflow-hidden text-center p-6">
+                            <img src="images/hair_coloring.webp" alt="የፀጉር ቀለም" class="w-full h-48 object-cover rounded-md mb-4">
+                            <h4 class="text-xl font-bold">የፀጉር ቀለም</h4>
+                        </div>
+                    </div>
+                    <!-- Treatment and Massage -->
+                    <div id="tab-content-5" class="service-card-container grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                        <div class="bg-gray-800 rounded-lg shadow-lg overflow-hidden text-center p-6">
+                            <img src="images/hair_treatment.webp" alt="የፀጉር ህክምና" class="w-full h-48 object-cover rounded-md mb-4">
+                            <h4 class="text-xl font-bold">የፀጉር ህክምና</h4>
+                        </div>
+                        <div class="bg-gray-800 rounded-lg shadow-lg overflow-hidden text-center p-6">
+                            <img src="images/foot_massage.webp" alt="የእግር ማሳጅ" class="w-full h-48 object-cover rounded-md mb-4">
+                            <h4 class="text-xl font-bold">የእግር ማሳጅ</h4>
+                        </div>
+                        <div class="bg-gray-800 rounded-lg shadow-lg overflow-hidden text-center p-6">
+                            <img src="images/head_massage.webp" alt="የራስ ማሳጅ" class="w-full h-48 object-cover rounded-md mb-4">
+                            <h4 class="text-xl font-bold">የራስ ማሳጅ</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Appointment Page -->
+        <section id="appointment" class="page">
+            <div class="container mx-auto px-6 py-16 md:py-24">
+                <div class="text-center mb-12">
+                    <h2 class="text-4xl font-bold text-white font-display">ቀጠሮ ይያዙ</h2>
+                    <p class="max-w-2xl mx-auto mt-4 text-gray-400">ጉብኝትዎን ለማስያዝ ቀላሉ መንገድ በቴሌግራም፣ በዋትስአፕ ወይም በኤስኤምኤስ በቀጥታ እኛን ማግኘት ነው።</p>
+                </div>
+                <div class="max-w-2xl mx-auto bg-gray-800 p-8 rounded-lg shadow-lg">
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                        <a href="https://t.me/AregahgnAJ" class="cta-button w-full sm:w-auto text-center bg-sky-500 text-white font-bold py-3 px-8 rounded-full text-lg shadow-lg flex items-center justify-center gap-2" target="_blank" rel="noopener noreferrer">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 11.944 0zM17 9.1c.01.16.02.32.02.48 0 .49-.05.97-.14 1.44-.09.49-.24.97-.42 1.41-.18.45-.42.88-.7 1.29-.28.4-.62.77-1 1.1-.38.33-.8.61-1.25.85-.45.24-.93.43-1.43.58-.5.15-1.01.25-1.53.3l-.22.02c-.54.04-1.07.02-1.6-.05-.53-.07-1.05-.2-1.56-.38-.5-.18-.98-.42-1.44-.7a5.53 5.53 0 0 1-1.29-1.07c-.01.01.1.03.1.03.2.14.41.26.63.37.22.1.45.18.69.25.24.06.48.1.72.12.24.02.48.02.72.01.2-.01.4-.04.59-.08.19-.04.38-.1.57-.16.19-.06.37-.14.55-.23.18-.09.35-.2.51-.32.17-.12.32-.26.47-.41.15-.15.28-.31.41-.48.13-.17.24-.36.35-.55.11-.19.2-.4.28-.6.08-.2.15-.41.21-.61.06-.2.1-.41.14-.61.04-.2.06-.4.08-.61.02-.2.02-.4.02-.6 0-.2-.01-.39-.02-.59-.01-.2-.04-.39-.07-.58-.03-.19-.08-.38-.13-.56-.05-.18-.12-.36-.2-.53-.08-.17-.18-.33-.28-.49a.93.93 0 0 0-.17-.22c-.06-.07-.12-.13-.19-.19a.75.75 0 0 0-.16-.13c-.05-.04-.1-.08-.16-.11a.7.7 0 0 0-.17-.08.7.7 0 0 0-.18-.04.79.79 0 0 0-.19 0c-.06 0-.13.01-.19.03a.92.92 0 0 0-.5.23c-.15.1-.28.23-.4.37-.11.14-.21.3-.3.46-.08.17-.15.34-.21.52-.06.18-.1.37-.14.56-.04.19-.06.38-.07.57 0 .19.01.39.03.58.02.19.05.39.09.58.04.19.1.38.16.57.06.19.14.37.22.55.08.18.18.35.29.51.11.16.23.31.36.45.14.14.28.27.43.39.15.12.31.22.48.31.17.09.34.17.52.24.18.07.36.12.55.16.19.04.38.07.57.09.19.02.38.03.57.03s.38-.01.57-.03c.19-.02.37-.05.55-.09.18-.04.36-.09.53-.15.17-.06.34-.14.5-.22.16-.08.31-.18.45-.29.14-.11.28-.24.4-.37.1-.13.2-.27.28-.42.08-.15.15-.3.21-.46.06-.16.1-.32.14-.48.04-.16.06-.33.07-.49.01-.16.01-.33 0-.49s-.02-.32-.04-.48c-.02-.16-.05-.32-.09-.47-.04-.15-.1-.3-.16-.44-.06-.14-.14-.28-.22-.41-.08-.13-.18-.26-.28-.37-.1-.11-.22-.22-.34-.32s-.25-.18-.38-.26a3.52 3.52 0 0 0-.82-.41 3.52 3.52 0 0 0-.82-.41 3.1 3.1 0 0 0-1.2-.21c-.24 0-.48.03-.7.08-.23.06-.45.13-.66.23-.21.1-.41.22-.6.35-.19.13-.37.28-.53.45-.16.17-.3.35-.42.55-.12.2-.22.41-.3.63a4.55 4.55 0 0 0-.3 2.12c0 .28.03.56.08.83.06.27.14.54.24.8.1.26.23.52.37.76.15.24.32.48.5.7.18.22.39.43.6.62.22.19.45.37.7.53.25.16.51.3.78.42.27.12.55.23.83.31.28.08.57.15.86.19.29.04.58.06.87.06.32 0 .64-.03.95-.08.31-.06.62-.14.91-.25.29-.11.58-.25.85-.41.27-.16.53-.35.78-.56.25-.21.48-.45.7-.7.22-.25.42-.52.6-.8.18-.28.34-.58.48-.88.14-.3.26-.6.36-.91.1-.31.18-.62.24-.94.06-.32.09-.64.1-.96z"/></svg>
+                            በቴሌግራም ይያዙ
+                        </a>
+                        <a href="https://wa.me/251941982894" class="cta-button w-full sm:w-auto text-center bg-green-500 text-white font-bold py-3 px-8 rounded-full text-lg shadow-lg flex items-center justify-center gap-2" target="_blank" rel="noopener noreferrer">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 12c0 1.74.45 3.48 1.34 5l-1.4 5.13 5.26-1.38c1.45.81 3.09 1.25 4.71 1.25h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zM12.04 20.38h-.01c-1.48 0-2.95-.4-4.24-1.18l-.3-.18-3.15.82.84-3.08-.2-.32c-.86-1.35-1.32-2.9-1.32-4.49 0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.54-3.7 8.24-8.24 8.24zm4.49-5.93c-.25-.12-1.47-.72-1.7-.82s-.39-.12-.56.12c-.17.25-.64.82-.79 1-.15.17-.3.2-.56.07-.25-.12-1.07-.39-2.04-1.26-.75-.68-1.26-1.52-1.4-1.78-.15-.25-.02-.38.1-.51.11-.11.25-.28.37-.42.12-.15.17-.25.25-.42.07-.17.04-.31-.02-.43s-.56-1.34-.76-1.84c-.2-.48-.4-.42-.55-.42h-.48c-.17 0-.44.07-.66.31-.22.25-.86.85-.86 2.07s.88 2.4 1 2.57c.12.17 1.75 2.67 4.24 3.73.59.25 1.05.4 1.41.51.7.22 1.34.19 1.82.12.53-.08 1.47-.6 1.68-1.18.2-.58.2-1.08.15-1.18-.07-.12-.25-.2-.5-.31z"/></svg>
+                            በዋትስአፕ ይያዙ
+                        </a>
+                        <a href="sms:+251941982894" class="cta-button w-full sm:w-auto text-center bg-gray-600 text-white font-bold py-3 px-8 rounded-full text-lg shadow-lg flex items-center justify-center gap-2">
+                           <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM6 9h12v2H6V9zm8 5H6v-2h8v2zm4-6H6V6h12v2z"/></svg>
+                            በኤስኤምኤስ ይያዙ
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Page -->
+        <section id="gallery-page" class="page">
+            <div class="container mx-auto px-6 py-16 md:py-24">
+                <h2 class="text-4xl font-bold text-center mb-12 font-display">ማዕከለ-ስዕላት</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <img src="images/indoor_veiw.webp" alt="የሳሎናችን ምቹ የመጠበቂያ ቦታ።" class="w-full h-auto rounded-lg shadow-lg">
+                    <img src="images/VIP_room.webp" alt="ልዩ የቪአይፒ ክፍል ከምርጥ ወንበር ጋር።" class="w-full h-auto rounded-lg shadow-lg">
+                    <img src="images/Washing_room.webp" alt="ንጹህ እና ዘመናዊ የፀጉር ማጠቢያ ጣቢያ።" class="w-full h-auto rounded-lg shadow-lg">
+                    <img src="images/Reception.webp" alt="የመቀበያ ጠረጴዛችን ከምርቶቻችን ጋር።" class="w-full h-auto rounded-lg shadow-lg">
+                    <img src="images/Outdoor_veiw.webp" alt="የፀጉር ቤታችን ውጫዊ እይታ።" class="w-full h-auto rounded-lg shadow-lg">
+                    <img src="images/VIP_washing_view.webp" alt="የግል የቪአይፒ ፀጉር ማጠቢያ ጣቢያ እይታ።" class="w-full h-auto rounded-lg shadow-lg">
+                </div>
+            </div>
+        </section>
+
+        <!-- Shopping Page -->
+        <section id="shopping" class="page">
+            <div class="container mx-auto px-6 py-16 md:py-24 text-center">
+                <h2 class="text-4xl font-bold font-display mb-12">ምርቶቻችንን ይግዙ</h2>
+                <p class="text-xl text-gray-300">በቅርብ ቀን! በመስመር ላይ እንዲገዙዋቸው ምርጥ የሆኑ የወንዶች የውበት መጠበቂያ ምርቶችን እያዘጋጀን ነው።</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 border-t border-gray-700">
+        <div class="container mx-auto px-6 py-8 text-center text-gray-400">
+            <h3 class="text-2xl font-bold text-white font-display">AJ <span class="text-amber-400">VIP</span> MEN'S SALON</h3>
+            <p class="mt-2">ቦሌ ሪያሊቲ ፕላዛ፣ 3ኛ ፎቅ፣ አዲስ አበባ፣ ኢትዮጵያ</p>
+            <p>በየቀኑ ክፍት ነው: 2:30 ጥዋት - 3:00 ማታ</p>
+            <p class="mt-2 text-lg font-semibold text-white">
+                ይደውሉ: <a href="tel:+251913008612" class="hover:text-amber-400">+251913008612</a> / <a href="tel:+251912420986" class="hover:text-amber-400">+251912420986</a>
+            </p>
+            
+            <!-- Social Media Icons -->
+            <div class="flex justify-center space-x-6 mt-6">
+                 <a href="https://t.me/hairstylesETH" target="_blank" rel="noopener noreferrer" class="social-icon text-gray-400">
+                    <svg class="w-10 h-10" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 11.944 0zM17 9.1c.01.16.02.32.02.48 0 .49-.05.97-.14 1.44-.09.49-.24.97-.42 1.41-.18.45-.42.88-.7 1.29-.28.4-.62.77-1 1.1-.38.33-.8.61-1.25.85-.45.24-.93.43-1.43.58-.5.15-1.01.25-1.53.3l-.22.02c-.54.04-1.07.02-1.6-.05-.53-.07-1.05-.2-1.56-.38-.5-.18-.98-.42-1.44-.7a5.53 5.53 0 0 1-1.29-1.07c-.01.01.1.03.1.03.2.14.41.26.63.37.22.1.45.18.69.25.24.06.48.1.72.12.24.02.48.02.72.01.2-.01.4-.04.59-.08.19-.04.38-.1.57-.16.19-.06.37-.14.55-.23.18-.09.35-.2.51-.32.17-.12.32-.26.47-.41.15-.15.28-.31.41-.48.13-.17.24-.36.35-.55.11-.19.2-.4.28-.6.08-.2.15-.41.21-.61.06-.2.1-.41.14-.61.04-.2.06-.4.08-.61.02-.2.02-.4.02-.6 0-.2-.01-.39-.02-.59-.01-.2-.04-.39-.07-.58-.03-.19-.08-.38-.13-.56-.05-.18-.12-.36-.2-.53-.08-.17-.18-.33-.28-.49a.93.93 0 0 0-.17-.22c-.06-.07-.12-.13-.19-.19a.75.75 0 0 0-.16-.13c-.05-.04-.1-.08-.16-.11a.7.7 0 0 0-.17-.08.7.7 0 0 0-.18-.04.79.79 0 0 0-.19 0c-.06 0-.13.01-.19.03a.92.92 0 0 0-.5.23c-.15.1-.28.23-.4.37-.11.14-.21.3-.3.46-.08.17-.15.34-.21.52-.06.18-.1.37-.14.56-.04.19-.06.38-.07.57 0 .19.01.39.03.58.02.19.05.39.09.58.04.19.1.38.16.57.06.19.14.37.22.55.08.18.18.35.29.51.11.16.23.31.36.45.14.14.28.27.43.39.15.12.31.22.48.31.17.09.34.17.52.24.18.07.36.12.55.16.19.04.38.07.57.09.19.02.38.03.57.03s.38-.01.57-.03c.19-.02.37-.05.55-.09.18-.04.36-.09.53-.15.17-.06.34-.14.5-.22.16-.08.31-.18.45-.29.14-.11.28-.24.4-.37.1-.13.2-.27.28-.42.08-.15.15-.3.21-.46.06-.16.1-.32.14-.48.04-.16.06-.33.07-.49.01-.16.01-.33 0-.49s-.02-.32-.04-.48c-.02-.16-.05-.32-.09-.47-.04-.15-.1-.3-.16-.44-.06-.14-.14-.28-.22-.41-.08-.13-.18-.26-.28-.37-.1-.11-.22-.22-.34-.32s-.25-.18-.38-.26a3.52 3.52 0 0 0-.82-.41 3.52 3.52 0 0 0-.82-.41 3.1 3.1 0 0 0-1.2-.21c-.24 0-.48.03-.7.08-.23.06-.45.13-.66.23-.21.1-.41.22-.6.35-.19.13-.37.28-.53.45-.16.17-.3.35-.42.55-.12.2-.22.41-.3.63a4.55 4.55 0 0 0-.3 2.12c0 .28.03.56.08.83.06.27.14.54.24.8.1.26.23.52.37.76.15.24.32.48.5.7.18.22.39.43.6.62.22.19.45.37.7.53.25.16.51.3.78.42.27.12.55.23.83.31.28.08.57.15.86.19.29.04.58.06.87.06.32 0 .64-.03.95-.08.31-.06.62-.14.91-.25.29-.11.58-.25.85-.41.27-.16.53-.35.78-.56.25-.21.48-.45.7-.7.22-.25.42-.52.6-.8.18-.28.34-.58.48-.88.14-.3.26-.6.36-.91.1-.31.18-.62.24-.94.06-.32.09-.64.1-.96z"/></svg>
+                </a>
+                <a href="https://www.facebook.com/share/1HihCRDZgK/" target="_blank" rel="noopener noreferrer" class="social-icon text-gray-400">
+                    <svg class="w-10 h-10" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 0c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm3 8h-1.35c-.538 0-.65.221-.65.778v1.222h2l-.209 2h-1.791v7h-3v-7h-2v-2h2v-2.136c0-1.297 1.193-2.864 2.993-2.864h1.707v3z"/></svg>
+                </a>
+                <a href="https://www.tiktok.com/@ajlema1" target="_blank" rel="noopener noreferrer" class="social-icon text-gray-400">
+                    <svg class="w-10 h-10" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 0c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm4.406 9.425c-.234-.012-.465-.034-.693-.058v5.568c0 2.21-2.264 4.025-5.051 4.025-2.788 0-5.051-1.815-5.051-4.025s2.263-4.025 5.051-4.025c.231 0 .458.014.678.04v-2.344c-.219-.026-.44-.04-.666-.04-4.249 0-7.717 2.723-7.717 6.091 0 3.369 3.468 6.092 7.717 6.092 4.249 0 7.717-2.723 7.717-6.092v-5.626c-.002.007-.156 1.488-2.283 1.488z"/></svg>
+                </a>
+                <a href="https://www.instagram.com/lemaaregahegn?igsh=ZzJzdzkxYnZ2MG5x" target="_blank" rel="noopener noreferrer" class="social-icon text-gray-400">
+                    <svg class="w-10 h-10" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.85s-.011 3.585-.069 4.85c-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07s-3.585-.012-4.85-.07c-3.252-.148-4.771-1.691-4.919-4.919-.058-1.265-.069-1.645-.069-4.85s.011-3.585.069-4.85c.149-3.225 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.85-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948s.014 3.667.072 4.947c.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072s3.667-.014 4.947-.072c4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.947s-.014-3.667-.072-4.947c-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.689-.073-4.948-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.162 6.162 6.162 6.162-2.759 6.162-6.162-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4s1.791-4 4-4 4 1.79 4 4-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44 1.441-.645 1.441-1.44c.001-.795-.644-1.44-1.441-1.44z"/></svg>
+                </a>
+            </div>
+            <div class="mt-6">
+                <p>&copy; 2025 AJ VIP MEN'S SALON. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const navLinks = document.querySelectorAll('.nav-link');
+            const pages = document.querySelectorAll('.page');
+            const ctaButtons = document.querySelectorAll('[data-page-target]');
+
+            function showPage(pageId) {
+                pages.forEach(page => page.classList.remove('active'));
+                const targetPage = document.getElementById(pageId);
+                if (targetPage) targetPage.classList.add('active');
+
+                navLinks.forEach(link => {
+                    link.classList.remove('active');
+                    if (link.getAttribute('data-page') === pageId) {
+                        link.classList.add('active');
+                    }
+                });
+                const mobileMenu = document.getElementById('mobile-menu');
+                mobileMenu.classList.add('hidden');
+                window.scrollTo(0, 0);
+            }
+
+            navLinks.forEach(link => {
+                link.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    showPage(link.getAttribute('data-page'));
+                });
+            });
+            
+            ctaButtons.forEach(button => {
+                button.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    showPage(button.getAttribute('data-page-target'));
+                });
+            });
+
+            const mobileMenuButton = document.getElementById('mobile-menu-button');
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenuButton.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+
+            const serviceTabs = document.querySelectorAll('.service-tab');
+            const serviceCardContainers = document.querySelectorAll('.service-card-container');
+
+            serviceTabs.forEach(tab => {
+                tab.addEventListener('click', () => {
+                    const tabId = tab.getAttribute('data-tab');
+                    
+                    serviceTabs.forEach(t => t.classList.remove('active'));
+                    tab.classList.add('active');
+
+                    serviceCardContainers.forEach(container => {
+                        container.classList.remove('active');
+                    });
+                    const targetContainer = document.getElementById(`tab-content-${tabId}`);
+                    if (targetContainer) {
+                        targetContainer.classList.add('active');
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
